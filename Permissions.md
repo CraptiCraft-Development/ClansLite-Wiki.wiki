@@ -62,3 +62,8 @@ ClansLite comes with 19 permissions. _(Some are granted by default, to revoke th
 * `clanslite.maxclansize.group5` - The ability to allow only group 5 size of clan. _(See config.yml)_
 
 * `clanslite.maxclansize.group6` - The ability to allow only group 6 size of clan. _(See config.yml)_
+
+
+
+# Home Page
+[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki)
