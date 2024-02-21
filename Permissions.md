@@ -26,6 +26,7 @@ ClansLite comes with 20 permissions:
 * `clanslite.maxclansize.group5`
 * `clanslite.maxclansize.group6`
 
+# **Permissions Descriptions**
 * `clanslite.*` - The main permission that allows access to ALL ClansLite features (Admin features included).
 
 * `clanslite.clan` - The primary permission to use all base ClansLite features (Non admin).
