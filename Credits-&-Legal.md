@@ -12,5 +12,6 @@ By downloading and using ClansLite you agree to the following Terms of Service:
 * You must have read the entire description of ClansLite on [SpigotMC](https://www.spigotmc.org/resources/clanslite-1-20-4-support.97163/) or on [Hangar.io](https://hangar.papermc.io/Loving11ish/ClansLite) before downloading and using.
 * This software is provided "as is", without warranty of any kind. I may not be held responsible for any accidental damage caused by this software.
 
-Copyright owner: Mark Loving (CraptiCraft Development)
-Last ToS update: 21/02/2024
+
+* Copyright owner: Mark Loving (CraptiCraft Development)
+* Last ToS update: 21/02/2024
