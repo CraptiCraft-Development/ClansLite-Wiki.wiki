@@ -18,7 +18,7 @@ Thank you for looking at ClansLite Please feel free to browse this wiki and lear
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Config.yml)
 
 ### Messages.yml
-
+[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Messages.yml)
 
 ### Clangui.yml
 
