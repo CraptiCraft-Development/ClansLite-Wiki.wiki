@@ -1,0 +1,23 @@
+# Placholders
+Full list of current available placeholders:
+
+To be able to use these The latest release of [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) MUST be installed! Without it, only the above {CLAN} will be available.
+
+* `%clansLite_pluginVersion%`
+* `%clansLite_pluginAuthor%`
+* `%clansLite_baseServerVersion%`
+* `%clansLite_serverPackage%`
+* `%clansLite_clanName%`
+* `%clansLite_clanPrefix%`
+* `%clansLite_friendlyFire%`
+* `%clansLite_clanHomeSet%`
+* `%clansLite_clanMembersSize%`
+* `%clansLite_clanAllySize%`
+* `%clansLite_clanEnemySize%`
+* `%clansLite_playerPointBalance%`
+* `%clansLite_clanPointBalance%`
+* `%clansLite_clanChestMaxAllowed%`
+* `%clansLite_clanChestCurrentLocked%`
+
+~~~~~~~~~~
+**NO PAPI ECLOUD DOWNLOAD IS REQUIRED! ALL PLACEHOLDERS ARE INTERNAL TO CLANSLITE**
