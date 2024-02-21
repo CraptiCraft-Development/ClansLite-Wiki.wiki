@@ -15,3 +15,8 @@ By downloading and using ClansLite you agree to the following Terms of Service:
 
 * Copyright owner: Mark Loving (CraptiCraft Development)
 * Last ToS update: 21/02/2024
+
+
+
+# Home Page
+[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki)
