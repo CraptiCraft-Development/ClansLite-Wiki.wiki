@@ -21,3 +21,8 @@ To be able to use these The latest release of [PlaceholderAPI](https://www.spigo
 
 
 **NO PAPI ECLOUD DOWNLOAD IS REQUIRED! ALL PLACEHOLDERS ARE INTERNAL TO CLANSLITE**
+
+
+
+# Home Page
+[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki)
