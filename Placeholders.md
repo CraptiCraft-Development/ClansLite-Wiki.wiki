@@ -19,5 +19,5 @@ To be able to use these The latest release of [PlaceholderAPI](https://www.spigo
 * `%clansLite_clanChestMaxAllowed%`
 * `%clansLite_clanChestCurrentLocked%`
 
-~~~~~~~~~~
+
 **NO PAPI ECLOUD DOWNLOAD IS REQUIRED! ALL PLACEHOLDERS ARE INTERNAL TO CLANSLITE**
