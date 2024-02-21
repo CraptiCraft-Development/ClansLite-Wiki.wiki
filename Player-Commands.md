@@ -53,3 +53,8 @@ The `/clanchest` command is the base command to use the chest protection system,
 * `/clanchest unlock` - Unlock the single chest that you're looking at.
 * `/clanchest accesslist` - See what players have access to that chest.
 * `/clanchest buylock <amount>` - Purchase a new chest lock or multiple.
+
+
+
+# Home Page
+[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki)
