@@ -3,7 +3,7 @@ Welcome to the ClansLite wiki!
 Thank you for looking at ClansLite Please feel free to browse this wiki and learn more about how to use ClansLite and its API.
 
 ### Player Commands
-
+[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Player-Commands)
 
 ### Admin/Console Commands
 
