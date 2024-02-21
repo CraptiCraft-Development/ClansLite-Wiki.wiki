@@ -11,3 +11,7 @@ The `/clanadmin` command is purely for server admins only. 4 arguments are imple
 * `/clanadmin disband byname: <clan-name>` - This allows admins to delete any clans using the clans name.
 * `/clanadmin about` - This give you an overview of the plugin's core information.
 
+
+
+# Home Page
+[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki)
