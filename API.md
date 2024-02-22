@@ -44,3 +44,12 @@ To start, you're going to want to add ClansLite as a dependency or soft dependan
 	        implementation 'com.github.CraptiCraft-Development:ClansLite-API:[CURRENT-VERSION]'
 	}
 ```
+
+
+
+# _**More Coming Soon**_
+
+
+
+# Home Page
+[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki)
