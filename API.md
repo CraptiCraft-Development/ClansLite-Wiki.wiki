@@ -22,6 +22,7 @@ To start, you're going to want to add ClansLite as a dependency or soft dependan
 	    <groupId>com.github.CraptiCraft-Development</groupId>
 	    <artifactId>ClansLite-API</artifactId>
 	    <version>[CURRENT-VERSION]</version>
+            <scope>provided</scope>
 	</dependency>
 ```
 
