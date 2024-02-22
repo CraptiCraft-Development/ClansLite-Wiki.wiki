@@ -47,7 +47,7 @@ To start, you're going to want to add ClansLite as a dependency or soft dependan
 
 
 
-# _**More Coming Soon**_
+# _**More Coming Soon...**_
 
 
 
