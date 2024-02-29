@@ -146,7 +146,7 @@ public final class ClansLiteAPITest extends JavaPlugin {
 
 
 
-# **Using API Methods**
+# **Using API Methods In Commands**
 
 Now that you have the instance of the API available to you, you can now access the available methods to you. In the below example, we make use of a test command to fetch and then display information about a clan back to the player that executed the command:
 
@@ -232,6 +232,89 @@ public class Test implements CommandExecutor {
 ```
 
 * _Please note_: The use of @TechnicallyCoded's FoliaLib is to show how you can make use of the API methods either on Spigot/Paper or Folia servers.  This also demonstrates how that some methods are best to run delayed or in an asynchronous manor for performance/efficiency reasons.
+
+
+
+# **Using API Methods In Events**
+
+You can also make use of the API methods in event listeners too.  Below is an example using the Bukkit `PlayerJoinEvent`:
+``` Java
+package me.loving11ish.clansliteapitest.listeners;
+
+import com.tcoded.folialib.FoliaLib;
+import me.loving11ish.clans.api.ClansLiteAPI;
+import me.loving11ish.clans.api.models.Clan;
+import me.loving11ish.clansliteapitest.ClansLiteAPITest;
+import org.bukkit.entity.Player;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.Listener;
+import org.bukkit.event.player.PlayerJoinEvent;
+
+public class PlayerConnectionListener implements Listener {
+
+    private final FoliaLib foliaLib = ClansLiteAPITest.getFoliaLib();
+
+    @EventHandler
+    public void onPlayerJoin(PlayerJoinEvent event) {
+        // Get the player
+        Player player = event.getPlayer();
+
+        // Check if ClansLiteAPI is found
+        if (ClansLiteAPITest.getPlugin().getClansLiteAPI() == null) {
+            player.sendMessage("ClansLiteAPI not found!");
+            return;
+        }
+
+        // Get ClansLiteAPI from the plugin
+        ClansLiteAPI clansLiteAPI = ClansLiteAPITest.getPlugin().getClansLiteAPI();
+
+        // Check if the player is in a clan
+        if (clansLiteAPI.getClanByBukkitPlayer(player) != null) {
+            player.sendMessage("You are in a clan!");
+        } else {
+            player.sendMessage("You are not in a clan!");
+        }
+
+        // Check if the player is in a clan, if not, let's create a clan
+        if (clansLiteAPI.getClanByBukkitPlayer(player) != null) {
+            player.sendMessage("You are in a clan!");
+            Clan clan = clansLiteAPI.getClanByBukkitPlayer(player);
+            player.sendMessage("Your clan: " + clan.getClanFinalName());
+
+        } else {
+
+            // Create a clan
+            player.sendMessage("You are not in a clan!");
+            player.sendMessage("Let's create a clan!");
+
+            // Let's create a clan, but run this task later to avoid world loading lag
+            foliaLib.getImpl().runAtEntityLater(player, (task) -> {
+                Clan clan = clansLiteAPI.createClan(player, "TestClan");
+                if (clan != null) {
+                    player.sendMessage("Clan created!");
+
+                    // Get the clan information
+                    player.sendMessage("Your clan: " + clan.getClanFinalName());
+                    player.sendMessage("Your clan tag: " + clan.getClanPrefix());
+                    player.sendMessage("Your clan points: " + clan.getClanPoints());
+                    player.sendMessage("Your clan members: " + clan.getClanMembers());
+                    player.sendMessage("Your clan allies: " + clan.getClanAllies());
+                    player.sendMessage("Your clan enemies: " + clan.getClanEnemies());
+
+                } else {
+                    // Failed to create a clan
+                    player.sendMessage("Clan not created!");
+                }
+            }, 20L * 10L); // 10 seconds later
+
+        }
+    }
+}
+```
+
+* _Please note_: If you are doing similar to the above example, ensure that you run your code in a delayed task as trying to run API operations immediately when a player joins a server **WILL** cause extreme lag due to loading the world around a player and could even crash the server if you try to do too much.
+
+
 
 # Home Page
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki)
