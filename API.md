@@ -51,7 +51,7 @@ To start, you're going to want to add ClansLite as a dependency or soft dependan
 
 Once you have added the API to your project, you can start interfacing with it.  The first thing you need to do load the instance of the plugin within the `onEnable()` method in your plugin.
 
-ClansLite-API uses the less well known `RegisteredServiceProvider` system provided by Bukkit for its interfacing with external plugins.  The ClansLite plugin itself already registers as the provider for the API, so if the ClansLite plugin is correctly enabled on the server, then the API classes have been successfully registered.
+ClansLite-API uses the less well known `RegisteredServiceProvider` system provided by Bukkit for its interfacing with external plugins.  The ClansLite plugin itself already registers as the provider for the API, so if the ClansLite plugin is correctly enabled on the server, then the API classes have been successfully registered.  Don't forget to add `ClansLite` as either a soft dependency or a dependency in your `plugin.yml` too.
 
 * Here is an example main class for how to get the API instance:
 ```
