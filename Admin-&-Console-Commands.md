@@ -9,6 +9,7 @@ The `/clanadmin` command is purely for server admins only. 4 arguments are imple
 * `/clanadmin reload` - This reloads the plugins config.yml & the messages.yml files from disk.
 * `/clanadmin disband <owner-name>` - This allows admins to delete any clans using the clans owner name.
 * `/clanadmin disband byname: <clan-name>` - This allows admins to delete any clans using the clans name.
+* `/clanadmin info <clan-name>` - This allows admins to see all the info about the provided clan.
 * `/clanadmin about` - This give you an overview of the plugin's core information.
 
 
