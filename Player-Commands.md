@@ -22,6 +22,7 @@ The `/clan` command is the main command of the plugin, with `/clan` you can do t
 * `/clan transfer <player>` - Transfer your clan to another owner.
 * `/clan points [withdraw|deposit] <amount>` - Deposit or withdraw points from/to your clan.
 * `/clan playerpoints <listall>` - Show the amount of points you or another have gathered from PvP.
+* `/clan topclans` - Get a list of the top 10 clans as ranked by the clan points value.
 
 
 
@@ -53,6 +54,15 @@ The `/clanchest` command is the base command to use the chest protection system,
 * `/clanchest unlock` - Unlock the single chest that you're looking at.
 * `/clanchest accesslist` - See what players have access to that chest.
 * `/clanchest buylock <amount>` - Purchase a new chest lock or multiple.
+
+
+
+# **/topclans**
+Aliases: `/topc`, `/tc`
+
+The `/topclans` command is the command that allows you to view the top 10 clans:
+
+* `/topclans` - Get a list of the top 10 clans as ranked by the clan points value.
 
 
 
