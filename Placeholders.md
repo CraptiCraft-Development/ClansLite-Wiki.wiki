@@ -1,7 +1,7 @@
 # Placholders
 Full list of current available placeholders:
 
-To be able to use these The latest release of [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) MUST be installed! Without it, only the {CLAN} will be available for use with EssentialsX Chat.
+To be able to use these The latest release of [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) MUST be installed! Without it, only the `{CLAN}` will be available for use with EssentialsX Chat.
 
 * `%clansLite_pluginVersion%`
 * `%clansLite_pluginAuthor%`
