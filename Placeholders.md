@@ -18,6 +18,10 @@ To be able to use these The latest release of [PlaceholderAPI](https://www.spigo
 * `%clansLite_clanPointBalance%`
 * `%clansLite_clanChestMaxAllowed%`
 * `%clansLite_clanChestCurrentLocked%`
+* `%clansLite_topClanName_<number>%`
+* `%clansLite_topClanValue_<number>%`
+* `%clansLite_topPlayerName_<number>%`
+* `%clansLite_topPlayerValue_<number>%`
 
 
 **NO PAPI ECLOUD DOWNLOAD IS REQUIRED! ALL PLACEHOLDERS ARE INTERNAL TO CLANSLITE**
