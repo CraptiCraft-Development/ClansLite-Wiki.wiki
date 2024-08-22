@@ -1,7 +1,6 @@
 # Permissions
 ClansLite comes with 19 permissions. _(Some are granted by default, to revoke those, simply negate them within your permissions plugin.)_
 
-
 ```
 name: ClansLite
 version: '1.5.2'
@@ -173,7 +172,6 @@ permissions:
                 default: op
                 description: "The ability to bypass the friendly fire status set by a clan."
 ```
-
 
 
 
