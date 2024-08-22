@@ -4,7 +4,7 @@ ClansLite comes with 19 permissions. _(Some are granted by default, to revoke th
 
 ```
 name: ClansLite
-version: '${project.version}'
+version: '1.5.2'
 main: me.loving11ish.clans.Clans
 api-version: 1.16
 folia-supported: true
