@@ -1,67 +1,179 @@
 # Permissions
 ClansLite comes with 19 permissions. _(Some are granted by default, to revoke those, simply negate them within your permissions plugin.)_
 
-* `clanslist.*`
-* `clanslite.clan`
-* `clanslite.clan.prefixcolors`
-* `clanslite.admin`
-* `clanslite.update`
-* `clanslite.bypass.*`
-* `clanslite.bypass.homecooldown`
-* `clanslite.bypass.homedelay`
-* `clanslite.bypass.chatcooldown`
-* `clanslite.bypass.chests`
-* `clanslite.bypass.pvp`
-* `clanslite.chat.spy`
-* `clanslite.points.listall`
-* `clanslite.maxclansize.*`
-* `clanslite.maxclansize.group1`
-* `clanslite.maxclansize.group2`
-* `clanslite.maxclansize.group3`
-* `clanslite.maxclansize.group4`
-* `clanslite.maxclansize.group5`
-* `clanslite.maxclansize.group6`
 
-# **Permissions Descriptions**
-* `clanslite.*` - The main permission that allows access to ALL ClansLite features (Admin features included).
+```
+name: ClansLite
+version: '${project.version}'
+main: me.loving11ish.clans.Clans
+api-version: 1.16
+folia-supported: true
+prefix: ClansLite
+authors: [ Loving11ish, GameKuchen, TechnicallyCoded ]
+description: A simple and lightweight Clans plugin for Minecraft.
+website: https://www.spigotmc.org/resources/clanslite.97163/
+softdepend: [ PlaceholderAPI, PlugManX ]
+commands:
+  clan:
+    description: Create, delete and manage clans!
+    usage: "Usage: /clan [create|disband|invite|kick|info|list|prefix|transfer|ally|enemy|sethome|delhome|home|points|playerpoints]"
+    aliases:
+      - clans
+      - c
+      - cl
+  topclans:
+    description: View the top clans on the server.
+    usage: "Usage: /topclans"
+    permission: clanslite.command.clan.top
+    aliases:
+      - topc
+      - tc
+  clanadmin:
+    description: Admin commands for clans.
+    usage: "Usage: /clanadmin [save|reload|about]"
+    permission: clanslite.admin
+    aliases:
+      - ca
+      - cla
+  clanchat:
+    description: Send a message to your clan members only.
+    usage: "Usage: /clanchat <message>"
+    permission: clanslite.clan
+    aliases:
+      - clanc
+      - cchat
+      - chat
+  clanchatspy:
+    description: Allows admins to see ALL clan chat messages.
+    usage: "Usage: /clanchatspy"
+    permission: clanslite.chat.spy
+    aliases:
+      - cs
+      - ccs
+      - spy
+  clanchest:
+    description: Protect your clan chests.
+    usage: "Usage: /clanchest [lock|unlock|accesslist|buylock]"
+    permission: clanslite.clan
+    aliases:
+      - cchest
+      - cch
+      - cht
 
-* `clanslite.clan` - The primary permission to use all base ClansLite features (Non admin).
+permissions:
 
-* `clanslite.clan.prefixcolors` - The ability to add colours and styling to the clan prefix.
+  clanslite.maxclansize.group1:
+    default: true
+    description: "The default tiered group size permission."
 
-* `clanslite.admin` - The admin permission that grants ALL admin features.
+  clanslite.*:
+    default: op
+    description: "The main permission that allows access to ALL ClansLite features (Admin features included)."
+    children:
 
-* `clanslist.update` - The permission to receive in game notification if a plugin update is available.
+      clanslite.admin:
+        description: "The admin permission that grants ALL admin features."
+        children:
+          clanslite.chat.spy:
+            default: op
+            description: "The permission to use the `/clanchatspy` command and feature."
+          clanslite.update:
+            default: op
+            description: "The permission to receive in game notification if a plugin update is available."
+          clanslite.maxclansize.*:
+            default: op
+            description: "The ability to have an unlimited number of clan members."
+          clanslite.points.listall:
+            default: op
+            description: "The ability to use the `/clan playerpoints listall` command to see all players points."
 
-* `clanslite.bypass.*` - The master bypass permission that allows bypassing of ALL internal limits and protections.
+          clanslite.command.clan.*:
+            default: true
+            description: "The ability to use all `/clan` commands."
+            children:
+              clanslite.command.clan.ally:
+                default: true
+                description: "The ability to use the `/clan ally` command."
+              clanslite.command.clan.create:
+                default: true
+                description: "The ability to use the `/clan create` command."
+              clanslite.command.clan.delhome:
+                default: true
+                description: "The ability to use the `/clan delhome` command."
+              clanslite.command.clan.disband:
+                default: true
+                description: "The ability to use the `/clan disband` command."
+              clanslite.command.clan.enemy:
+                default: true
+                description: "The ability to use the `/clan enemy` command."
+              clanslite.command.clan.home:
+                default: true
+                description: "The ability to use the `/clan home` command."
+              clanslite.command.clan.info:
+                default: true
+                description: "The ability to use the `/clan info` command."
+              clanslite.command.clan.invite:
+                default: true
+                description: "The ability to use the `/clan invite` command."
+              clanslite.command.clan.join:
+                default: true
+                description: "The ability to use the `/clan join` command."
+              clanslite.command.clan.kick:
+                default: true
+                description: "The ability to use the `/clan kick` command."
+              clanslite.command.clan.leave:
+                default: true
+                description: "The ability to use the `/clan leave` command."
+              clanslite.command.clan.list:
+                default: true
+                description: "The ability to use the `/clan list` command."
+              clanslite.command.clan.playerpoints:
+                default: true
+                description: "The ability to use the `/clan playerpoints` command."
+              clanslite.command.clan.points:
+                default: true
+                description: "The ability to use the `/clan points` command."
+              clanslite.command.clan.prefix:
+                default: true
+                description: "The ability to use the `/clan prefix` command."
+                children:
+                  clanslite.command.clan.prefix.prefixcolors:
+                    default: true
+                    description: "The ability to add colours and styling to the clan prefix."
+              clanslite.command.clan.pvp:
+                default: true
+                description: "The ability to use the `/clan pvp` command."
+              clanslite.command.clan.sethome:
+                default: true
+                description: "The ability to use the `/clan sethome` command."
+              clanslite.command.clan.top:
+                default: true
+                description: "The ability to use the `/clan top` command."
+              clanslite.command.clan.transfer:
+                default: true
+                description: "The ability to use the `/clan transfer` command."
 
-* `clanslite.bypass.homecooldown` - The ability to bypass the `/clan home` cooldown timer.
+          clanslite.bypass.*:
+            default: op
+            description: "The master bypass permission that allows bypassing of ALL internal limits and protections."
+            children:
+              clanslite.bypass.homecooldown:
+                default: op
+                description: "The ability to bypass the `/clan home` cooldown timer."
+              clanslite.bypass.homedelay:
+                default: op
+                description: "The ability to bypass the `/clan home` warm up delay timer."
+              clanslite.bypass.chatcooldown:
+                default: op
+                description: "The ability to bypass the `/clanchat <message>` cooldown timer."
+              clanslite.bypass.chests:
+                default: op
+                description: "The ability to bypass the protections on any locked chests."
+              clanslite.bypass.pvp:
+                default: op
+                description: "The ability to bypass the friendly fire status set by a clan."
+```
 
-* `clanslite.bypass.homedelay` - The ability to bypass the `/clan home` warm up delay timer.
-
-* `clanslite.bypass.chatcooldown` - The ability to bypass the `/clanchat <message>` cooldown timer.
-
-* `clanslite.bypass.chests` - The ability to bypass the protections on any locked chests.
-
-* `clanslite.bypass.pvp` -  The ability to bypass the friendly fire status set by a clan.
-
-* `clanslite.chat.spy` - The permission to use the `/clanchatspy` command and feature.
-
-* `clanslite.points.listall` - The ability to use the `/clan playerpoints listall` command to see all players points.
-
-* `clanslite.maxclansize.*` - The ability to have an unlimited number of clan members.
-
-* `clanslite.maxclansize.group1` - The default tiered group size permission. _(See config.yml)_
-
-* `clanslite.maxclansize.group2` - The ability to allow only group 2 size of clan. _(See config.yml)_
-
-* `clanslite.maxclansize.group3` - The ability to allow only group 3 size of clan. _(See config.yml)_
-
-* `clanslite.maxclansize.group4` - The ability to allow only group 4 size of clan. _(See config.yml)_
-
-* `clanslite.maxclansize.group5` - The ability to allow only group 5 size of clan. _(See config.yml)_
-
-* `clanslite.maxclansize.group6` - The ability to allow only group 6 size of clan. _(See config.yml)_
 
 
 
