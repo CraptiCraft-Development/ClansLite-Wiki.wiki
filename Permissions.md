@@ -3,15 +3,8 @@ ClansLite comes with permissions. _(Some are granted by default, to revoke those
 
 ```
 name: ClansLite
-version: '1.5.2'
-main: me.loving11ish.clans.Clans
-api-version: 1.16
-folia-supported: true
-prefix: ClansLite
-authors: [ Loving11ish, GameKuchen, TechnicallyCoded ]
-description: A simple and lightweight Clans plugin for Minecraft.
-website: https://www.spigotmc.org/resources/clanslite.97163/
-softdepend: [ PlaceholderAPI, PlugManX ]
+version: '1.5.3'
+
 commands:
   clan:
     description: Create, delete and manage clans!
@@ -23,7 +16,6 @@ commands:
   topclans:
     description: View the top clans on the server.
     usage: "Usage: /topclans"
-    permission: clanslite.command.clan.top
     aliases:
       - topc
       - tc
@@ -37,7 +29,6 @@ commands:
   clanchat:
     description: Send a message to your clan members only.
     usage: "Usage: /clanchat <message>"
-    permission: clanslite.clan
     aliases:
       - clanc
       - cchat
@@ -45,7 +36,6 @@ commands:
   clanchatspy:
     description: Allows admins to see ALL clan chat messages.
     usage: "Usage: /clanchatspy"
-    permission: clanslite.chat.spy
     aliases:
       - cs
       - ccs
@@ -53,7 +43,6 @@ commands:
   clanchest:
     description: Protect your clan chests.
     usage: "Usage: /clanchest [lock|unlock|accesslist|buylock]"
-    permission: clanslite.clan
     aliases:
       - cchest
       - cch
@@ -85,6 +74,27 @@ permissions:
           clanslite.points.listall:
             default: op
             description: "The ability to use the `/clan playerpoints listall` command to see all players points."
+
+          clanslite.command.chat:
+            default: true
+            description: "The ability to use the `/clanchat <message>` command."
+
+          clanslite.command.chest.*:
+            default: true
+            description: "The ability to use all `/clanchest` commands."
+            children:
+              clanslite.command.chest.accesslist:
+                default: true
+                description: "The ability to use the `/clanchest accesslist` command."
+              clanslite.command.chest.buylock:
+                default: true
+                description: "The ability to use the `/clanchest buylock` command."
+              clanslite.command.chest.lock:
+                default: true
+                description: "The ability to use the `/clanchest lock` command."
+              clanslite.command.chest.unlock:
+                default: true
+                description: "The ability to use the `/clanchest unlock` command."
 
           clanslite.command.clan.*:
             default: true
