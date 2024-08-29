@@ -10,6 +10,8 @@ The `/clanadmin` command is purely for server admins only. 4 arguments are imple
 * `/clanadmin disband <owner-name>` - This allows admins to delete any clans using the clans owner name.
 * `/clanadmin disband byname: <clan-name>` - This allows admins to delete any clans using the clans name.
 * `/clanadmin info <clan-name>` - This allows admins to see all the info about the provided clan.
+* `/clanadmin playerinfo <player>` - This allows admins to see all the info about the provided player's clan.
+* `/clanadmin visithome <clan-name>` - This allows admins to visit the provided clans home location.
 * `/clanadmin about` - This give you an overview of the plugin's core information.
 
 
