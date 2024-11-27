@@ -3,7 +3,7 @@ ClansLite comes with permissions. _(Some are granted by default, to revoke those
 
 ```
 name: ClansLite
-version: '1.5.3'
+version: '1.5.4'
 
 commands:
   clan:
