@@ -3,7 +3,7 @@ ClansLite comes with permissions. _(Some are granted by default, to revoke those
 
 ```
 name: ClansLite
-version: '1.5.4'
+version: '1.6.0'
 
 commands:
   clan:
@@ -49,11 +49,6 @@ commands:
       - cht
 
 permissions:
-
-  clanslite.maxclansize.group1:
-    default: true
-    description: "The default tiered group size permission."
-
   clanslite.*:
     default: op
     description: "The main permission that allows access to ALL ClansLite features (Admin features included)."
@@ -80,7 +75,7 @@ permissions:
             description: "The ability to use the `/clanchat <message>` command."
 
           clanslite.command.chest.*:
-            default: true
+            default: op
             description: "The ability to use all `/clanchest` commands."
             children:
               clanslite.command.chest.accesslist:
@@ -97,7 +92,7 @@ permissions:
                 description: "The ability to use the `/clanchest unlock` command."
 
           clanslite.command.clan.*:
-            default: true
+            default: op
             description: "The ability to use all `/clan` commands."
             children:
               clanslite.command.clan.ally:
