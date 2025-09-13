@@ -1,4 +1,4 @@
-# How To Use `{CLAN}` With EssentialsX Chat
+# **How To Use `{CLAN}` With EssentialsX Chat**
 In the latest versions of EssentialsX, the developers moved to using the Paper Chat Event code by default instead of the original (and more stable) Bukkit/Spigot AsyncPlayerChatEvent.
 
 When they did this it broke how ClansLite natively injects the Clan prefix value into the `{CLAN}` variable inside the EssentialsX config.yml.
