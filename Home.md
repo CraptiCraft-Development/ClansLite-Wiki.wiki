@@ -14,6 +14,9 @@ Thank you for looking at ClansLite Please feel free to browse this wiki and lear
 ### Placeholders
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Placeholders)
 
+### Using EssentialsX Chat
+[Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Using-EssentialsX-Chat)
+
 ### Config.yml
 [Click Here](https://github.com/CraptiCraft-Development/ClansLite-Wiki/wiki/Config.yml)
 
