@@ -3,7 +3,7 @@ ClansLite comes with permissions. _(Some are granted by default, to revoke those
 
 ```
 name: ClansLite
-version: '1.6.0'
+version: '1.6.3'
 
 commands:
   clan:
@@ -144,6 +144,9 @@ permissions:
                   clanslite.command.clan.prefix.prefixcolors:
                     default: true
                     description: "The ability to add colours and styling to the clan prefix."
+                  clanslite.command.clan.prefix.prefixformatting:
+                    default: true
+                    description: "The ability to format the clan prefix with special characters."
               clanslite.command.clan.pvp:
                 default: true
                 description: "The ability to use the `/clan pvp` command."
