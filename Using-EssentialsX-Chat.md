@@ -16,6 +16,15 @@ The above setting is located in the EssentialsX Chat section of the EssentialsX 
 
 After changing this you **MUST** fully **RESTART** the server so the events can be registered correctly by EssentialsX.
 
+If you find that the `{CLAN}` placeholder is still not registering correctly at startup, simply increase the following in the `config.yml` until the placeholder registers correctly:
+
+```YAML
+  delay-essentials-chat-registration:
+    #How long in seconds do you wish to delay the event listener registration on plugin load? [Default value: 10]
+    #This only needs adjusting if you encounter issue with the {CLAN} placeholder not correctly registering.
+    time: 10 # <-- Increase this gradually and test until the lowest working value is reached.
+```
+
 
 
 
