@@ -55,7 +55,7 @@ By downloading, installing, or using the Software/plugins, the User acknowledges
 14. Unlawful Use 
 Any and all unlawful use of the software is prohibited. this is for recreational purposes only. any and all liability is assumed by the customer/user the company CraptiCraft development and Mark Phillip Loving are not liable for any unlawful use of this software.   
 ```
-Last ToS update: 18/01/2026
+Last ToS update: 11/05/2026
 
 
 
