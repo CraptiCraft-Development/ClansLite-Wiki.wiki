@@ -4,7 +4,7 @@ This is a list of ALL available player/in-game and console commands that are ava
 # **/clanadmin Command**
 Aliases: `/ca`, `/cla`
 
-The `/clanadmin` command is purely for server admins only. 4 arguments are implemented which are:
+The `/clanadmin` command is purely for server admins only. 8 arguments are implemented which are:
 * `/clanadmin save` - which will save all current clan info to the clans.yml data file.
 * `/clanadmin reload` - This reloads the plugin files from disk.
 * `/clanadmin disband <owner-name>` - This allows admins to delete any clans using the clans owner name.
