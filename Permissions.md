@@ -3,7 +3,7 @@ ClansLite comes with permissions. _(Some are granted by default, to revoke those
 
 ```
 name: ClansLite
-version: '1.6.3'
+version: '1.6.4'
 
 commands:
   clan:
@@ -11,7 +11,6 @@ commands:
     usage: "Usage: /clan [create|disband|invite|kick|info|list|prefix|transfer|ally|enemy|sethome|delhome|home|points|playerpoints]"
     aliases:
       - clans
-      - c
       - cl
   topclans:
     description: View the top clans on the server.
@@ -28,11 +27,12 @@ commands:
       - cla
   clanchat:
     description: Send a message to your clan members only.
-    usage: "Usage: /clanchat <message>"
+    usage: "Usage: /clanchat <message>, or /clanchat toggle to toggle clan chat mode on/off."
     aliases:
       - clanc
       - cchat
       - chat
+      - c
   clanchatspy:
     description: Allows admins to see ALL clan chat messages.
     usage: "Usage: /clanchatspy"
