@@ -2,7 +2,7 @@
 This is a list of ALL available player/in-game commands that are available. _(Some of these are granted by default, others require permissions to be set)._
 
 # **/clan Command**
-Aliases: `/clans`, `/c`, `/cl`
+Aliases: `/clans`, `/cl`
 
 The `/clan` command is the main command of the plugin, with `/clan` you can do the following:
 
@@ -27,11 +27,12 @@ The `/clan` command is the main command of the plugin, with `/clan` you can do t
 
 
 # **/clanchat Command**
-Aliases: `/clanc`, `/cchat`, `/chat`
+Aliases: `/clanc`, `/cchat`, `/chat`, `/c`
 
 The `/clanchat` command is for the sole purpose of utilising the per clan chat.  The following syntax is accepted:
 
 * `/clanchat <message>` - This will send a message to only the members of YOUR clan or the clan you are in.
+* `/clanchat` - Toggles in or out of the clan chat talking.
 
 
 
